@@ -1,0 +1,46 @@
+{
+  "site": {
+    "title": "Naki // N4-K2",
+    "description": "Developer \u2022 Gamer \u2022 Storyteller \u2022 Worldbuilder",
+    "author": "Naki",
+    "version": "0.1.0",
+    "lastUpdated": "2026-08-17"
+  },
+  "profile": {
+    "displayName": "Naki",
+    "aliases": [
+      "N4-K2",
+      "Nawkies"
+    ],
+    "pronouns": "he/him",
+    "roles": [
+      "Developer",
+      "Gamer",
+      "Storyteller",
+      "Worldbuilder"
+    ],
+    "tagline": "I make things, add one feature, and accidentally turn them into entire systems.",
+    "region": "Texas, USA",
+    "timezone": "Central Time",
+    "status": "ONLINE",
+    "activity": "Probably building something",
+    "brain": "37 tabs open"
+  },
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "just-Naki-here",
+      "url": "https://github.com/just-Naki-here"
+    },
+    {
+      "label": "Roblox",
+      "handle": "N4k2i",
+      "url": "https://www.roblox.com/users/profile?username=N4k2i"
+    },
+    {
+      "label": "AO3",
+      "handle": "N4k2",
+      "url": "https://archiveofourown.org/users/N4k2"
+    }
+  ]
+}

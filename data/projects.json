@@ -1,0 +1,67 @@
+[
+  {
+    "id": "found-in-the-noise",
+    "title": "TAHAUFYA: Found in the Noise",
+    "type": "Writing / Worldbuilding",
+    "status": "In Development",
+    "summary": "A large-scale fiction and worldbuilding project centered around Naki/N4-K2, Mako, and an expanding original cast, species, relationships, locations, and lore.",
+    "tags": [
+      "writing",
+      "worldbuilding",
+      "characters",
+      "lore"
+    ]
+  },
+  {
+    "id": "broken-lives",
+    "title": "Casualties: Unknown \u2014 Broken Lives",
+    "type": "LitRPG / Progression Fantasy",
+    "status": "In Development",
+    "summary": "A progression-focused story built around Expies, levels, stats, classes, abilities, quests, evolutions, territory progression, allies, and antagonists.",
+    "tags": [
+      "writing",
+      "litrpg",
+      "progression",
+      "worldbuilding"
+    ]
+  },
+  {
+    "id": "tsi-math-prep",
+    "title": "TSI Math Prep",
+    "type": "Minecraft Java Mod",
+    "status": "Prototype / Expanding",
+    "summary": "An educational Minecraft project that turns math, reading, writing, science, mastery, achievements, and progression into interactive gameplay.",
+    "tags": [
+      "minecraft",
+      "java",
+      "education",
+      "modding"
+    ]
+  },
+  {
+    "id": "linglox-mod",
+    "title": "Lingo / Linglox Minecraft Project",
+    "type": "Minecraft Java Mod",
+    "status": "In Development",
+    "summary": "A large content project inspired by Lingo and Linglox concepts, including colors, materials, checkers, chains, prompts, progression, and a very large advancement system.",
+    "tags": [
+      "minecraft",
+      "java",
+      "linglox",
+      "modding"
+    ]
+  },
+  {
+    "id": "tcme",
+    "title": "The Coding: Mega Edition",
+    "type": "Linglox Realm / Puzzle Project",
+    "status": "Planned / In Development",
+    "summary": "A coding-heavy Linglox realm concept designed around a huge number of prompts, alternate answers, programming puzzles, and layered progression.",
+    "tags": [
+      "linglox",
+      "puzzles",
+      "coding",
+      "realm"
+    ]
+  }
+]

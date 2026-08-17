@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en" data-theme="void">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#08070f">
+  <meta name="description" content="Naki // N4-K2 — Developer, gamer, storyteller, and worldbuilder.">
+  <meta name="author" content="Naki">
+  <title>Naki // N4-K2</title>
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script defer src="js/data.js"></script>
+  <script defer src="js/theme.js"></script>
+  <script defer src="js/navigation.js"></script>
+  <script defer src="js/search.js"></script>
+  <script defer src="js/projects.js"></script>
+  <script defer src="js/terminal.js"></script>
+  <script defer src="js/secrets.js"></script>
+  <script defer src="js/accessibility.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="page-noise" aria-hidden="true"></div>
+  <div class="page-stars" id="stars" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <div class="boot-screen" id="bootScreen">
+    <div class="boot-panel">
+      <p class="eyebrow">N4-K2 SYSTEM</p>
+      <div class="terminal-lines" id="bootLines" aria-live="polite"></div>
+      <button class="button button-primary" id="enterSite" type="button">
+        ENTER DATABASE
+      </button>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="shell nav-shell">
+      <a class="brand" href="#home" aria-label="Naki home">
+        <span class="brand-mark">N4</span>
+        <span class="brand-divider">/</span>
+        <span class="brand-copy">
+          <strong>Naki</strong>
+          <small>N4-K2 Database</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button"
+              aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#interests">Interests</a>
+        <a href="#links">Links</a>
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle visual mode">
+          <span aria-hidden="true">◐</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="shell hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">IDENTITY RECORD // ACTIVE</p>
+          <h1>
+            <span class="hero-hello">HEY, I'M</span>
+            <span class="gradient-text">NAKI</span>
+          </h1>
+          <p class="hero-aliases">N4-K2 <span>•</span> Nawkies</p>
+          <p class="hero-lede">
+            Developer • Gamer • Storyteller • Worldbuilder
+          </p>
+          <p class="hero-description">
+            I make games, mods, stories, systems, puzzles, lore, and projects
+            that have a habit of becoming significantly larger than originally planned.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#about">EXPLORE PROFILE</a>
+            <a class="button button-ghost" href="#projects">VIEW PROJECTS</a>
+          </div>
+
+          <div class="hero-tags" aria-label="Primary interests">
+            <span>JAVA</span>
+            <span>LUAU</span>
+            <span>PYTHON</span>
+            <span>WORLDBUILDING</span>
+            <span>MINECRAFT</span>
+            <span>ROBLOX</span>
+          </div>
+        </div>
+
+        <aside class="status-terminal reveal" aria-label="Current profile status">
+          <div class="terminal-topbar">
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span>profile.status</span>
+          </div>
+          <div class="terminal-body">
+            <p><span class="terminal-key">STATUS</span><span class="status-online">ONLINE</span></p>
+            <p><span class="terminal-key">ACTIVITY</span><span>Making something</span></p>
+            <p><span class="terminal-key">PROJECTS</span><span>Too many</span></p>
+            <p><span class="terminal-key">BRAIN</span><button class="terminal-secret" data-secret="tabs">37 tabs open</button></p>
+            <p><span class="terminal-key">LORE</span><span>Expanding</span></p>
+            <p><span class="terminal-key">ALIGNMENT</span><span>Chaotic Creative</span></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-divider" id="about">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">PROFILE // 01</p>
+          <h2>About Me</h2>
+          <p>A slightly over-engineered introduction to the person behind the projects.</p>
+        </div>
+
+        <div class="profile-layout">
+          <article class="glass-card about-copy reveal">
+            <h3>HELLO, INTERNET.</h3>
+            <p>
+              I'm <strong>Naki</strong>, also known online as <strong>N4-K2</strong>
+              and <strong>Nawkies</strong>. I'm a developer, gamer, writer,
+              worldbuilder, and general creator of things that frequently grow past
+              their original scope.
+            </p>
+            <p>
+              I like turning ideas into actual systems. Sometimes that means code.
+              Sometimes it means a Minecraft mod, a Roblox mechanic, a puzzle,
+              a fictional species, a progression system, or an entire setting with
+              enough lore to require its own database.
+            </p>
+            <p>
+              I especially enjoy projects where technical and creative work overlap:
+              designing mechanics, building progression, writing characters,
+              structuring information, and figuring out how lots of separate ideas
+              can fit together into one coherent thing.
+            </p>
+            <p>
+              I'm rarely working on only one project at a time. There is usually a
+              current project, a side project, a project that became a main project,
+              and at least one idea sitting in a folder waiting to become a problem.
+            </p>
+          </article>
+
+          <div class="profile-stack">
+            <article class="glass-card reveal">
+              <div class="card-label">QUICK DATA</div>
+              <dl class="data-list">
+                <div><dt>Name</dt><dd>Naki</dd></div>
+                <div><dt>Aliases</dt><dd>N4-K2 / Nawkies</dd></div>
+                <div><dt>Pronouns</dt><dd>he/him</dd></div>
+                <div><dt>Region</dt><dd>Texas, USA</dd></div>
+                <div><dt>Timezone</dt><dd>Central Time</dd></div>
+                <div><dt>Roles</dt><dd>Developer / Gamer / Storyteller</dd></div>
+              </dl>
+            </article>
+
+            <article class="glass-card reveal">
+              <div class="card-label">OPERATING CONDITIONS</div>
+              <div class="meter-list">
+                <div class="meter-row">
+                  <span>Ideas</span>
+                  <div class="meter"><i style="--value:100%"></i></div>
+                  <b>CONSTANT</b>
+                </div>
+                <div class="meter-row">
+                  <span>Lore</span>
+                  <div class="meter"><i style="--value:97%"></i></div>
+                  <b>EXPANDING</b>
+                </div>
+                <div class="meter-row">
+                  <span>Projects</span>
+                  <div class="meter"><i style="--value:94%"></i></div>
+                  <b>YES</b>
+                </div>
+                <div class="meter-row">
+                  <span>Sleep</span>
+                  <div class="meter"><i style="--value:21%"></i></div>
+                  <b>QUESTIONABLE</b>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="interests">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">PROFILE // 02</p>
+          <h2>Interests</h2>
+          <p>The categories most likely to turn a short conversation into a very long one.</p>
+        </div>
+
+        <div class="interest-grid">
+          <article class="feature-card reveal">
+            <div class="feature-number">01</div>
+            <h3>Gaming</h3>
+            <p>
+              Minecraft Java Edition, Roblox, Linglox, Deltarune,
+              progression systems, puzzle games, strange mechanics,
+              customization, and games that reward exploration.
+            </p>
+            <div class="tag-cloud">
+              <span>MINECRAFT</span><span>ROBLOX</span><span>LINGLOX</span>
+              <span>PUZZLES</span><span>PROGRESSION</span>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-number">02</div>
+            <h3>Development</h3>
+            <p>
+              I like programming most when it becomes something interactive:
+              a game mechanic, mod, automation tool, progression system,
+              puzzle framework, or a weird experiment that actually works.
+            </p>
+            <div class="tag-cloud">
+              <span>JAVA</span><span>LUAU</span><span>PYTHON</span>
+              <span>JAVASCRIPT</span><span>C#</span><span>C++</span><span>C</span>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-number">03</div>
+            <h3>Writing</h3>
+            <p>
+              Character-heavy fiction, progression fantasy, dark fantasy,
+              species design, relationships, antagonists, abilities, histories,
+              and enough worldbuilding to make a wiki inevitable.
+            </p>
+            <div class="tag-cloud">
+              <span>FICTION</span><span>LORE</span><span>CHARACTERS</span>
+              <span>WORLDBUILDING</span>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-number">04</div>
+            <h3>Aesthetics</h3>
+            <p>
+              Cosmic, void, glitch, eldritch, dark fantasy, neon,
+              crimson, purple, black, blue, digital interfaces,
+              databanks, terminals, and things that look slightly dangerous.
+            </p>
+            <div class="tag-cloud">
+              <span>COSMIC</span><span>VOID</span><span>GLITCH</span>
+              <span>ELDRITCH</span><span>NEON</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="developer">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">PROFILE // 03</p>
+          <h2>Developer Profile</h2>
+          <p>Code, tools, languages, and the kind of things I enjoy building.</p>
+        </div>
+
+        <div class="dev-grid">
+          <article class="code-window reveal">
+            <div class="window-bar">
+              <span>developer_profile.js</span>
+              <span class="window-actions">— □ ×</span>
+            </div>
+            <pre><code><span class="code-keyword">const</span> <span class="code-var">naki</span> = {
+  roles: [
+    <span class="code-string">"developer"</span>,
+    <span class="code-string">"gamer"</span>,
+    <span class="code-string">"storyteller"</span>,
+    <span class="code-string">"worldbuilder"</span>
+  ],
+
+  languages: [
+    <span class="code-string">"Lua / Luau"</span>,
+    <span class="code-string">"Python"</span>,
+    <span class="code-string">"Java"</span>,
+    <span class="code-string">"JavaScript"</span>,
+    <span class="code-string">"C#"</span>,
+    <span class="code-string">"C++"</span>,
+    <span class="code-string">"C"</span>
+  ],
+
+  currentProjectCount: <span class="code-number">Infinity</span>
+};</code></pre>
+          </article>
+
+          <article class="glass-card reveal">
+            <div class="card-label">I LIKE BUILDING</div>
+            <ul class="check-list">
+              <li>Minecraft mods</li>
+              <li>Roblox systems</li>
+              <li>Game mechanics</li>
+              <li>Progression systems</li>
+              <li>Puzzle mechanics</li>
+              <li>Interactive tools</li>
+              <li>Automation</li>
+              <li>Large content projects</li>
+              <li>Experimental prototypes</li>
+            </ul>
+          </article>
+        </div>
+
+        <blockquote class="big-quote reveal">
+          “Why make a tiny feature when I can accidentally turn it into an entire progression system?”
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="projects">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">DATABASE // PROJECTS</p>
+          <h2>Projects</h2>
+          <p>Some of the things currently occupying an unreasonable percentage of my brain.</p>
+        </div>
+
+        <div class="project-toolbar reveal">
+          <label class="search-box">
+            <span class="sr-only">Search projects</span>
+            <input id="projectSearch" type="search" placeholder="Search projects, tags, or types...">
+            <span aria-hidden="true">⌕</span>
+          </label>
+
+          <div class="filter-row" id="projectFilters" aria-label="Project filters">
+            <button class="filter is-active" data-filter="all" type="button">ALL</button>
+            <button class="filter" data-filter="writing" type="button">WRITING</button>
+            <button class="filter" data-filter="minecraft" type="button">MINECRAFT</button>
+            <button class="filter" data-filter="linglox" type="button">LINGLOX</button>
+            <button class="filter" data-filter="coding" type="button">CODING</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <!-- JavaScript renders project cards here. -->
+        </div>
+
+        <p class="empty-state" id="projectEmpty" hidden>
+          No project records matched that search.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">DOCUMENTED PHENOMENON</p>
+          <h2>How a Naki Project Works</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="reveal"><b>01</b><span>Have small idea.</span></li>
+          <li class="reveal"><b>02</b><span>Start making small idea.</span></li>
+          <li class="reveal"><b>03</b><span>Add one feature.</span></li>
+          <li class="reveal"><b>04</b><span>Realize feature needs another feature.</span></li>
+          <li class="reveal"><b>05</b><span>Create progression system.</span></li>
+          <li class="reveal"><b>06</b><span>Add achievements.</span></li>
+          <li class="reveal"><b>07</b><span>Add lore.</span></li>
+          <li class="reveal"><b>08</b><span>Add several hundred more things.</span></li>
+          <li class="reveal"><b>09</b><span>Somehow there are now thousands of prompts.</span></li>
+          <li class="reveal"><b>10</b><span>“Okay, now what else is missing?”</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="currently">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">LIVE RECORD</p>
+          <h2>Currently</h2>
+          <p>This panel is designed to be easy to edit whenever your current obsession changes.</p>
+        </div>
+
+        <div class="currently-grid">
+          <article class="mini-card reveal"><span>PLAYING</span><strong>Various things</strong></article>
+          <article class="mini-card reveal"><span>BUILDING</span><strong>Probably multiple projects</strong></article>
+          <article class="mini-card reveal"><span>WRITING</span><strong>Worldbuilding + fiction</strong></article>
+          <article class="mini-card reveal"><span>LEARNING</span><strong>Whatever the current project demands</strong></article>
+          <article class="mini-card reveal"><span>OBSESSING OVER</span><strong>Systems, lore, and mechanics</strong></article>
+          <article class="mini-card reveal"><span>LAST UPDATED</span><strong>August 2026</strong></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="byi">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">INTERACTION NOTES</p>
+          <h2>Before You Interact</h2>
+        </div>
+
+        <div class="two-column">
+          <article class="glass-card reveal">
+            <h3>GOOD TO KNOW</h3>
+            <ul class="plain-list">
+              <li>I can talk a lot about projects I'm excited about.</li>
+              <li>I frequently jump between ideas and projects.</li>
+              <li>I like detailed conversations about games, code, writing, lore, puzzles, and systems.</li>
+              <li>If you ask about one of my worlds, you may receive an unreasonable amount of lore.</li>
+            </ul>
+          </article>
+
+          <article class="glass-card reveal">
+            <h3>PLEASE DON'T</h3>
+            <ul class="plain-list">
+              <li>Be intentionally disrespectful.</li>
+              <li>Start unnecessary drama.</li>
+              <li>Harass me or people I know.</li>
+              <li>Repost my work while claiming it as your own.</li>
+              <li>Try to obtain private information about me.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="faq">
+      <div class="shell narrow">
+        <div class="section-heading reveal">
+          <p class="eyebrow">DATABASE // FAQ</p>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="accordion" data-accordion>
+          <details class="reveal">
+            <summary>What's N4-K2?</summary>
+            <div>
+              <p>N4-K2 is one of the names and identities I use around my projects and online spaces.</p>
+            </div>
+          </details>
+
+          <details class="reveal">
+            <summary>What's Nawkies?</summary>
+            <div>
+              <p>Nawkies is the author name I use for writing-related projects.</p>
+            </div>
+          </details>
+
+          <details class="reveal">
+            <summary>What do you develop?</summary>
+            <div>
+              <p>Minecraft mods, Roblox-related systems, game mechanics, tools, puzzle systems, automation, and whatever else a project requires.</p>
+            </div>
+          </details>
+
+          <details class="reveal">
+            <summary>How many projects do you have?</summary>
+            <div>
+              <p>Yes.</p>
+            </div>
+          </details>
+
+          <details class="reveal">
+            <summary>Can I ask about your projects?</summary>
+            <div>
+              <p>Absolutely. This may be a decision you come to regret after receiving several pages of lore.</p>
+            </div>
+          </details>
+
+          <details class="reveal">
+            <summary>Do you finish projects?</summary>
+            <div>
+              <p>Next question.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="links">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">EXTERNAL CONNECTIONS</p>
+          <h2>Find Me</h2>
+          <p>Public profiles and places where my projects may escape containment.</p>
+        </div>
+
+        <div class="link-grid">
+          <a class="link-card reveal" href="https://github.com/just-Naki-here" target="_blank" rel="noopener noreferrer">
+            <span class="link-index">01</span>
+            <div><small>GITHUB</small><strong>just-Naki-here</strong></div>
+            <span class="link-arrow">↗</span>
+          </a>
+
+          <a class="link-card reveal" href="https://www.roblox.com/users/profile?username=N4k2i" target="_blank" rel="noopener noreferrer">
+            <span class="link-index">02</span>
+            <div><small>ROBLOX</small><strong>N4k2i</strong></div>
+            <span class="link-arrow">↗</span>
+          </a>
+
+          <a class="link-card reveal" href="https://archiveofourown.org/users/N4k2" target="_blank" rel="noopener noreferrer">
+            <span class="link-index">03</span>
+            <div><small>AO3</small><strong>N4k2</strong></div>
+            <span class="link-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section secret-section" id="secret" hidden>
+      <div class="shell narrow">
+        <div class="achievement-card">
+          <p class="eyebrow">ACHIEVEMENT UNLOCKED</p>
+          <h2>CURIOUS CREATURE</h2>
+          <p>You clicked something that probably did not need to be clicked.</p>
+          <div class="achievement-points">
+            <span>+10 Curiosity</span>
+            <span>+5 Lore</span>
+            <span>+1 Browser Tab</span>
+          </div>
+          <button class="button button-primary" id="closeSecret" type="button">RETURN TO DATABASE</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <strong>N4-K2 DATABASE</strong>
+        <p>Built with HTML, CSS, JavaScript, and an unnecessary amount of detail.</p>
+      </div>
+      <div class="footer-meta">
+        <span>VERSION 0.1.0</span>
+        <span>© <span id="currentYear"></span> Naki</span>
+        <a href="#top">RETURN TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="project-dialog" id="projectDialog">
+    <button class="dialog-close" id="dialogClose" type="button" aria-label="Close project details">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
