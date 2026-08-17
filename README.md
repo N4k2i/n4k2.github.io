@@ -11,8 +11,7 @@ A framework-free personal website designed for GitHub Pages.
 - No npm
 - No bundler
 - No external JavaScript libraries
-- No Carrd
-- No framework required
+
 
 ## Important files
 
